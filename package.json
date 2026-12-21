@@ -78,7 +78,7 @@
   "dependencies": {
     "@carbon/ibmdotcom-services": "^2.11.1",
     "@carbon/ibmdotcom-utilities": "^2.11.1",
-    "glob": "^14.0.2",
+    "glob": "^14.0.6",
     "minimist": "^1.2.8"
   },
   "resolutions": {
@@ -90,7 +90,7 @@
     "braces": "^3.0.3",
     "browserslist": "^4.28.7",
     "cookie": "^0.7.0",
-    "cross-spawn": "^7.0.5",
+    "cross-spawn": "^7.1.2",
     "decode-uri-component": "^0.5.1",
     "dompurify": "^3.4.17",
     "engine.io": "^6.6.7",
@@ -108,9 +108,9 @@
     "send": "^0.19.0",
     "serve-static": "^1.16.0",
     "socket.io-parser": "^4.2.7",
-    "tar": "^7.5.4",
+    "tar": "^8.0.0",
     "tmp": "^0.2.4",
-    "ws": "^8.17.1",
+    "ws": "^8.23.1",
     "handlebars": "^4.7.10",
     "minimatch": "^3.1.4",
     "micromatch": "^4.0.8",
