@@ -21,7 +21,7 @@
     "build:zip": "rimraf zip && yarn build && node ./scripts/prepare-zip.js && sh scripts/zip.sh && node ./scripts/clean-zip.js",
     "build:css": "node ./scripts/compile-css.js",
     "build:scss": "node ./scripts/generate-scss.js",
-    "build:deploy-preview": "gulp build:deploy-preview",
+    "build:deploy-preview": "yarn build && gulp build:deploy-preview",
     "build:cdn": "rimraf cdn && yarn build && node ./scripts/generate-cdn.js && webpack --config webpack.config.js",
     "unicodes": "node ./scripts/parse-unicodes.js",
     "preview": "rimraf public dist && yarn build:deploy-preview && node ./public/preview.js",

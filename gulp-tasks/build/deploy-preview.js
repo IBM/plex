@@ -26,7 +26,7 @@ function _listPackages() {
 
   listPackages.length && listPackages.forEach(( path ) => {
 
-    const [, family] = path.split("/");
+    const [, family] = path.split(/[\\/]/);
 
     _LIST_PACKAGES.push({
       family, 
